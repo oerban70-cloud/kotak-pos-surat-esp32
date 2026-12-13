@@ -4,7 +4,7 @@ Surat datang ke kotak pos, kamu tahunya tiga hari kemudian? Kotak pos ini
 bunyi sendiri begitu ada surat masuk — kamu dengar dari dalam rumah, tanpa
 harus bolak-balik mengecek kotak.
 
-Video Short: link menyusul setelah upload
+Video Short: https://youtube.com/shorts/h4xyhXAQpkM
 
 ## Cara kerja
 

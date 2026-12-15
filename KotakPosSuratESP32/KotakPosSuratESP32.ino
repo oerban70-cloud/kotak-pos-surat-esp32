@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/h4xyhXAQpkM
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // KotakPosSuratESP32.ino
 // Kotak pos bunyi saat ada surat masuk — ESP32 + sensor IR FC-51/KY-032 + buzzer aktif.
 // Cara kerja: sensor IR dipasang di dalam kotak pos menghadap ke arah jatuhnya
